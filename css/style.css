@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 10% 20% 1fr; /* sidebar | chats | chat area */
+  grid-template-rows: 60px 1fr; /* navbar | main content */
+  grid-template-areas:
+    "navbar navbar navbar"
+    "sidebar chats chatarea";
+  height: 100vh;
+  gap: 4px 20px; /* row-gap | column-gap */
+}
+
+/* Assign each section to its area */
+.navbar {
+  grid-area: navbar;
+  background: #efecec;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background: #d0cfd5;
+}
+
+.chats {
+  grid-area: chats;
+  background: #ddd7d7;
+}
+
+.chatarea {
+  grid-area: chatarea;
+  background: #dbd3d3;
+}
